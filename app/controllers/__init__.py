@@ -1,0 +1,1 @@
+"""RankUp Academy controllers."""
